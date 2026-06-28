@@ -1,0 +1,50 @@
+workflows:
+  ios-build:
+    name: iOS Build
+    instance_type: mac_mini_m1
+    max_build_duration: 60
+    environment:
+      vars:
+        XCODE_PROJECT: "WeightLossTracker.xcodeproj"
+        XCODE_SCHEME: "WeightLossTracker"
+        APP_STORE_CONNECT_ISSUER_ID: "YOUR_ISSUER_ID"
+        APP_STORE_CONNECT_KEY_IDENTIFIER: "YOUR_KEY_ID"
+        APP_STORE_CONNECT_PRIVATE_KEY: "YOUR_PRIVATE_KEY"
+        CERTIFICATE_PRIVATE_KEY: "YOUR_CERTIFICATE_PRIVATE_KEY"
+        PROVISIONING_PROFILE: "YOUR_PROVISIONING_PROFILE"
+    scripts:
+      - name: Set up keychain
+        script: |
+          KEYCHAIN_PATH=$HOME/Library/Keychains/codemagic.keychain-db
+          security create-keychain -p codemagic $KEYCHAIN_PATH
+          security default-keychain -s $KEYCHAIN_PATH
+          security unlock-keychain -p codemagic $KEYCHAIN_PATH
+          security set-keychain-settings -t 3600 -u $KEYCHAIN_PATH
+      - name: Install dependencies
+        script: |
+          pod install || echo "No Podfile found"
+      - name: Build app
+        script: |
+          xcodebuild -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -archivePath build/WeightLossTracker.xcarchive \
+            archive
+      - name: Export IPA
+        script: |
+          xcodebuild -exportArchive \
+            -archivePath build/WeightLossTracker.xcarchive \
+            -exportPath build/ipa \
+            -exportOptionsPlist exportOptions.plist
+    artifacts:
+      - build/ipa/*.ipa
+      - build/*.xcarchive
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
+      slack:
+        channel: "#builds"
+        notify_on_success: true
+        notify_on_failure: true

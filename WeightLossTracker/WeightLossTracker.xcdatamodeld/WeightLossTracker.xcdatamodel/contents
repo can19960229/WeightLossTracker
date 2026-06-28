@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21534" systemVersion="24F73" minimumToolsVersion="21507" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="User" representedClassName="User" syncable="YES">
+        <attribute name="id" attributeType="UUID" optional="YES" syncable="YES"/>
+        <attribute name="avatarData" attributeType="Binary" optional="YES" syncable="YES"/>
+        <attribute name="createdAt" attributeType="Date" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="initialWeight" attributeType="Double" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="nickname" attributeType="String" optional="YES" syncable="YES"/>
+        <attribute name="targetWeight" attributeType="Double" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="checkIns" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CheckIn" inverseName="user" syncable="YES"/>
+        <relationship name="photoRecords" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="PhotoRecord" inverseName="user" syncable="YES"/>
+        <relationship name="reminderSetting" optional="YES" toMany="NO" deletionRule="Cascade" destinationEntity="ReminderSetting" inverseName="user" syncable="YES"/>
+        <relationship name="weightRecords" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="WeightRecord" inverseName="user" syncable="YES"/>
+    </entity>
+    <entity name="CheckIn" representedClassName="CheckIn" syncable="YES">
+        <attribute name="checkInType" attributeType="String" optional="YES" syncable="YES"/>
+        <attribute name="date" attributeType="Date" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="note" attributeType="String" optional="YES" syncable="YES"/>
+        <relationship name="user" optional="YES" toMany="NO" deletionRule="Nullify" destinationEntity="User" inverseName="checkIns" syncable="YES"/>
+    </entity>
+    <entity name="WeightRecord" representedClassName="WeightRecord" syncable="YES">
+        <attribute name="date" attributeType="Date" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="note" attributeType="String" optional="YES" syncable="YES"/>
+        <attribute name="weight" attributeType="Double" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="user" optional="YES" toMany="NO" deletionRule="Nullify" destinationEntity="User" inverseName="weightRecords" syncable="YES"/>
+    </entity>
+    <entity name="PhotoRecord" representedClassName="PhotoRecord" syncable="YES">
+        <attribute name="date" attributeType="Date" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="photoData" attributeType="Binary" optional="YES" syncable="YES"/>
+        <relationship name="user" optional="YES" toMany="NO" deletionRule="Nullify" destinationEntity="User" inverseName="photoRecords" syncable="YES"/>
+    </entity>
+    <entity name="ReminderSetting" representedClassName="ReminderSetting" syncable="YES">
+        <attribute name="enabled" attributeType="Boolean" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="reminderTime" attributeType="Date" optional="YES" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="user" optional="YES" toMany="NO" deletionRule="Nullify" destinationEntity="User" inverseName="reminderSetting" syncable="YES"/>
+    </entity>
+    <elements>
+        <element name="User" positionX="200" positionY="140" width="128" height="160"/>
+        <element name="CheckIn" positionX="400" positionY="80" width="128" height="100"/>
+        <element name="WeightRecord" positionX="400" positionY="200" width="128" height="100"/>
+        <element name="PhotoRecord" positionX="400" positionY="320" width="128" height="100"/>
+        <element name="ReminderSetting" positionX="600" positionY="140" width="128" height="100"/>
+    </elements>
+</model>

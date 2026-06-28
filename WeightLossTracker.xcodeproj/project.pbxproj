@@ -1,0 +1,341 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C302E228A7F0C90030B45B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C302E128A7F0C90030B45B /* AppDelegate.swift */; };
+		00C302E528A7F0C90030B45B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C302E428A7F0C90030B45B /* SceneDelegate.swift */; };
+		00C302E828A7F0C90030B45B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C302E728A7F0C90030B45B /* ViewController.swift */; };
+		00C302EB28A7F0C90030B45B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00C302EA28A7F0C90030B45B /* Assets.xcassets */; };
+		00C302ED28A7F0C90030B45B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00C302EC28A7F0C90030B45B /* LaunchScreen.storyboard */; };
+		00C302F028A7F0C90030B45B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 00C302EF28A7F0C90030B45B /* Main.storyboard */; };
+		00C302F328A7F0C90030B45B /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 00C302F228A7F0C90030B45B /* Info.plist */; };
+		00D7209628A80E5E00A0D580 /* WeightLossTracker.xcdatamodeld in Resources */ = {isa = PBXBuildFile; fileRef = 00D7209528A80E5E00A0D580 /* WeightLossTracker.xcdatamodeld */; };
+		00D7209B28A810B500A0D580 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D7209A28A810B500A0D580 /* CoreDataManager.swift */; };
+		00D7209D28A810C500A0D580 /* DateFormatterManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D7209C28A810C500A0D580 /* DateFormatterManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00C302E028A7F0C90030B45B /* WeightLossTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeightLossTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00C302E128A7F0C90030B45B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		00C302E428A7F0C90030B45B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		00C302E728A7F0C90030B45B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		00C302EA28A7F0C90030B45B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00C302EC28A7F0C90030B45B /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		00C302EF28A7F0C90030B45B /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		00C302F228A7F0C90030B45B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00D7209528A80E5E00A0D580 /* WeightLossTracker.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = file.xcdatamodeld; path = WeightLossTracker.xcdatamodeld; sourceTree = "<group>"; };
+		00D7209A28A810B500A0D580 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		00D7209C28A810C500A0D580 /* DateFormatterManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatterManager.swift; sourceTree = "<group>"; };
+		00D7209F28A8110100A0D580 /* Models */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Models; sourceTree = "<group>"; };
+		00D720A128A8110C00A0D580 /* Views */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Views; sourceTree = "<group>"; };
+		00D720A328A8111100A0D580 /* ViewControllers */ = {isa = PBXFileReference; lastKnownFileType = folder; path = ViewControllers; sourceTree = "<group>"; };
+		00D720A528A8111600A0D580 /* Utils */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Utils; sourceTree = "<group>"; };
+		00D720A728A8111B00A0D580 /* Extensions */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Extensions; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00C302DE28A7F0C90030B45B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C302D028A7F0C90030B45B = {
+			isa = PBXGroup;
+			children = (
+				00C302E328A7F0C90030B45B /* WeightLossTracker */,
+				00C302DF28A7F0C90030B45B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00C302DF28A7F0C90030B45B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00C302E028A7F0C90030B45B /* WeightLossTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00C302E328A7F0C90030B45B /* WeightLossTracker */ = {
+			isa = PBXGroup;
+			children = (
+				00C302E128A7F0C90030B45B /* AppDelegate.swift */,
+				00C302E428A7F0C90030B45B /* SceneDelegate.swift */,
+				00C302E728A7F0C90030B45B /* ViewController.swift */,
+				00D7209F28A8110100A0D580 /* Models */,
+				00D720A128A8110C00A0D580 /* Views */,
+				00D720A328A8111100A0D580 /* ViewControllers */,
+				00D720A528A8111600A0D580 /* Utils */,
+				00D720A728A8111B00A0D580 /* Extensions */,
+				00D7209528A80E5E00A0D580 /* WeightLossTracker.xcdatamodeld */,
+				00C302EA28A7F0C90030B45B /* Assets.xcassets */,
+				00C302EC28A7F0C90030B45B /* LaunchScreen.storyboard */,
+				00C302EF28A7F0C90030B45B /* Main.storyboard */,
+				00C302F228A7F0C90030B45B /* Info.plist */,
+			);
+			path = WeightLossTracker;
+			sourceTree = "<group>";
+		};
+		00D720A528A8111600A0D580 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				00D7209A28A810B500A0D580 /* CoreDataManager.swift */,
+				00D7209C28A810C500A0D580 /* DateFormatterManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00C302DF28A7F0C90030B45B /* WeightLossTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00C302F528A7F0C90030B45B /* Build configuration list for PBXNativeTarget "WeightLossTracker" */;
+			buildPhases = (
+				00C302DE28A7F0C90030B45B /* Frameworks */,
+				00C302E628A7F0C90030B45B /* Sources */,
+				00C302E928A7F0C90030B45B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeightLossTracker;
+			productName = WeightLossTracker;
+			productReference = 00C302E028A7F0C90030B45B /* WeightLossTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00C302CF28A7F0C90030B45B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1400;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					00C302DF28A7F0C90030B45B = {
+						CreatedOnToolsVersion = 14.0;
+					};
+				};
+			};
+			buildConfigurationList = 00C302F428A7F0C90030B45B /* Build configuration list for PBXProject "WeightLossTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00C302D028A7F0C90030B45B;
+			productRefGroup = 00C302DF28A7F0C90030B45B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00C302DF28A7F0C90030B45B /* WeightLossTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00C302E928A7F0C90030B45B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00C302EB28A7F0C90030B45B /* Assets.xcassets in Resources */,
+				00C302ED28A7F0C90030B45B /* LaunchScreen.storyboard in Resources */,
+				00C302F028A7F0C90030B45B /* Main.storyboard in Resources */,
+				00C302F328A7F0C90030B45B /* Info.plist in Resources */,
+				00D7209628A80E5E00A0D580 /* WeightLossTracker.xcdatamodeld in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00C302E628A7F0C90030B45B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00C302E228A7F0C90030B45B /* AppDelegate.swift in Sources */,
+				00C302E528A7F0C90030B45B /* SceneDelegate.swift in Sources */,
+				00C302E828A7F0C90030B45B /* ViewController.swift in Sources */,
+				00D7209B28A810B500A0D580 /* CoreDataManager.swift in Sources */,
+				00D7209D28A810C500A0D580 /* DateFormatterManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00C302F628A7F0C90030B45B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00C302F728A7F0C90030B45B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		00C302F828A7F0C90030B45B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		00C302F928A7F0C90030B45B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00C302F428A7F0C90030B45B /* Build configuration list for PBXProject "WeightLossTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00C302F828A7F0C90030B45B /* Debug */,
+				00C302F928A7F0C90030B45B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00C302F528A7F0C90030B45B /* Build configuration list for PBXNativeTarget "WeightLossTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00C302F628A7F0C90030B45B /* Debug */,
+				00C302F728A7F0C90030B45B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 00C302CF28A7F0C90030B45B /* Project object */;
+}
